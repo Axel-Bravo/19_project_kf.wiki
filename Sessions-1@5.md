@@ -67,9 +67,13 @@ As on next session there will be the initial explanation of the __convolutional 
 # Session 5
 ## Course content
 Session devoted to the __theoretical explanation of _CNN_ networks__, different material used during the session for explanation:
- - https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/
- - https://towardsdatascience.com/applied-deep-learning-part-4-convolutional-neural-networks-584bc134c1e2
- - https://towardsdatascience.com/demystifying-convolutional-neural-networks-384785791596
+ - Explained the CNN structure:
+   - https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/
+   - https://towardsdatascience.com/applied-deep-learning-part-4-convolutional-neural-networks-584bc134c1e2
+   - https://towardsdatascience.com/demystifying-convolutional-neural-networks-384785791596
+ - Extra: More advanced types of convolutions:
+  - https://towardsdatascience.com/a-comprehensive-introduction-to-different-types-of-convolutions-in-deep-learning-669281e58215
+
 
 ## Homework
 We start to play with a Kaggle challenge; the [Plant Seedings Classification](https://www.kaggle.com/c/plant-seedlings-classification/data), no more __MNIST__! The goal is to start exploring this challenge by:
