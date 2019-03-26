@@ -24,7 +24,29 @@
 -----
 # Session 2
 ## Course content
+- Thoroughly explain the basic theory of neural networks, using the following [material](http://introtodeeplearning.com/materials/2019_6S191_L1.pdf):
+  1.  Perceptron
+  2. Neural Network on its __MLP__ (Multilayer Perceptron conception)
+  3. Gradient descend
+  4. Training procedure:
+     - Forward pass
+     - Loss calculation
+     - Backpropagation
+
+## Homework
+As a first vanilla training set, __MNIST__ dataset from [Kaggle](https://www.kaggle.com/c/digit-recognizer), to be solved:
+* Using which ever __machine learning__ algorithm
+* Using deep learning, as explained in the [tutorial](https://machinelearningmastery.com/tutorial-first-neural-network-python-keras/)
+To test the models there are two options:
+1. Split a test set, approximatively 20-25%, and test your models accuracy on it.
+2. Use the _leaderboard_ from Kaggle (recommended).
+-----
+
+# Session 1
+## Course content
 
 
 ## Homework
+
+
 -----
