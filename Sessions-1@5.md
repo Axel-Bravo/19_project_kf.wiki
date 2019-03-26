@@ -42,11 +42,13 @@ To test the models there are two options:
 2. Use the _leaderboard_ from Kaggle (recommended).
 -----
 
-# Session 1
+# Session 3
 ## Course content
-
+This l (session was a __practical session__ focused on the solution of different doubts that arose of the _MNIST_ realization, specifically of the __deep learning__ part; special focus was introduced in the necessity to start looking into the __official documentation__ (for Keras, see [here]()). A brief review on key deep learning concepts was done. 
 
 ## Homework
-
+No extra homework will be given, due to lack of _advancement_ from participants. A couple of days more to try to "improve" your homework, by:
+ - Trying to solve the problem at hand
+ - Trying new architectures
 
 -----
