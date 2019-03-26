@@ -72,7 +72,7 @@ Session devoted to the __theoretical explanation of _CNN_ networks__, different 
  - https://towardsdatascience.com/demystifying-convolutional-neural-networks-384785791596
 
 ## Homework
-We start to play with a Kaggle challenge; the [Plant Seedings Classification](https://www.kaggle.com/c/plant-seedlings-classification/data), no more __MNIST__! The goal is to start exploring this chaññenge by:
+We start to play with a Kaggle challenge; the [Plant Seedings Classification](https://www.kaggle.com/c/plant-seedlings-classification/data), no more __MNIST__! The goal is to start exploring this challenge by:
  - Understand the challenge 
  - EDA (Exploratory Data Analysis)
  - Prepare _neural networks_ ingestion pipelines 
