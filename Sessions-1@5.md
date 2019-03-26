@@ -44,7 +44,7 @@ To test the models there are two options:
 
 # Session 3
 ## Course content
-This session was a __practical session__ focused on the solution of different doubts that arose of the _MNIST_ realization, specifically of the __deep learning__ part; special focus was introduced in the necessity to start looking into the __official documentation__ (for Keras, see [here]()). A brief review on key deep learning concepts was done. 
+This session was a __practical session__ focused on the solution of different doubts that arose of the _MNIST_ realization, specifically of the __deep learning__ part; special focus was introduced in the necessity to start looking into the __official documentation__ (for Keras, see [here]()). A brief review on key deep learning concepts was done using this [playground](https://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=0.03&regularizationRate=0&noise=0&networkShape=4,2&seed=0.63366&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification&initZero=false&hideText=false).
 
 ## Homework
 No extra homework will be given, due to lack of _advancement_ from participants. A couple of days more to try to "improve" your homework, by:
@@ -53,8 +53,28 @@ No extra homework will be given, due to lack of _advancement_ from participants.
 
 -----
 
-# Session 4 - Pending
+# Session 4
 ## Course content
-During this session, the correction of the different homework done was effected. 
+During this session, the correction of the __MNIST__ homework was done.
 
 ## Homework
+As on next session there will be the initial explanation of the __convolutional neural networks__, _CNN_, a previous lookout to theory will help during the explanation:
+ - https://towardsdatascience.com/demystifying-convolutional-neural-networks-384785791596 
+ - https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/
+
+-----
+
+# Session 5
+## Course content
+Session devoted to the __theoretical explanation of _CNN_ networks__, different material used during the session for explanation:
+ - https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/
+ - https://towardsdatascience.com/applied-deep-learning-part-4-convolutional-neural-networks-584bc134c1e2
+ - https://towardsdatascience.com/demystifying-convolutional-neural-networks-384785791596
+
+## Homework
+We start to play with a Kaggle challenge; the [Plant Seedings Classification](https://www.kaggle.com/c/plant-seedlings-classification/data), no more __MNIST__! The goal is to start exploring this chaññenge by:
+ - Understand the challenge 
+ - EDA (Exploratory Data Analysis)
+ - Prepare _neural networks_ ingestion pipelines 
+
+The expected time allocation will be __3 sessions__.
