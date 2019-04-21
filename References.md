@@ -4,6 +4,13 @@
  - Optimizers, [OPT](https://vis.ensmallen.org/)
 
 # Theory
+## General 
+ - [Mysteries of Neural Networks - Math Behind Deep Networks](https://towardsdatascience.com/https-medium-com-piotr-skalski92-deep-dive-into-deep-networks-math-17660bc376ba)
+ - [Mysteries of Neural Networks - Preventing Overfitting](https://towardsdatascience.com/preventing-deep-neural-network-from-overfitting-953458db800a)
+ - [Mysteries of Neural Networks - Numpy NN](https://towardsdatascience.com/lets-code-a-neural-network-in-plain-numpy-ae7e74410795)
+ - [Mysteries of Neural Networks - Optimizers](https://towardsdatascience.com/how-to-train-neural-network-faster-with-optimizers-d297730b3713)
+ - [Mysteries of Neural Networks - Math Behind Convolutional Layers](https://towardsdatascience.com/gentle-dive-into-math-behind-convolutional-neural-networks-79a07dd44cf9)
+
 ## CNN
 - Advanced type of convolutions, [link](https://towardsdatascience.com/a-comprehensive-introduction-to-different-types-of-convolutions-in-deep-learning-669281e58215)
 
