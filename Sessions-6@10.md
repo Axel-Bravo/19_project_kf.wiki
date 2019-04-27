@@ -51,4 +51,6 @@ During this lesson we have done the final review of the solutions presented by p
 ## Homework
 For next week, starting the __exploratory data analysis__ of our _next challenge_ the `Histopathologic Cancer Detection`, see [here](https://www.kaggle.com/c/histopathologic-cancer-detection). :smiling_imp: 
 
+Additionally, I recommend reading the following [tutorial](https://towardsdatascience.com/gentle-dive-into-math-behind-convolutional-neural-networks-79a07dd44cf9), to __know how do *convolutional layers learn*__.
+
 -----
