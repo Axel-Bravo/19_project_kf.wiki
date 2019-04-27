@@ -38,4 +38,17 @@ Though if we have used as __image preprocessor__ the option of _flow_, we will g
 
 ## Homework
 Delivery of the __plant seedings classification__ challenge! Try to do you best and explore the possibilities that _transfer learning_ opens.
-For guidance on how to start implementing it, please refer to this: _[tutorial_1](https://towardsdatascience.com/keras-transfer-learning-for-beginners-6c9b8b7143e)_ and _[tutorial_2](https://medium.com/@14prakash/transfer-learning-using-keras-d804b2e04ef8)_
+For guidance on how to start implementing it, please refer to this: _[tutorial 1](https://towardsdatascience.com/keras-transfer-learning-for-beginners-6c9b8b7143e)_ and _[tutorial 2](https://medium.com/@14prakash/transfer-learning-using-keras-d804b2e04ef8)_
+
+
+-----
+# Session 9
+## Course content
+During this lesson we have done the final review of the solutions presented by participants, during the correction it was detected the presence of __overfitting__. Techniques used to prevent overfitting:
+ - __Architectures techniques__, i.e. techniques that depend on the _selection_ of layers and their properties; are [__dropout__](https://www.tensorflow.org/versions/r2.0/api_docs/python/tf/keras/layers/Dropout) and regularizations [__L1__](https://www.tensorflow.org/versions/r2.0/api_docs/python/tf/keras/regularizers/l1) sparse weigths and [__L2__](https://www.tensorflow.org/versions/r2.0/api_docs/python/tf/keras/regularizers/l2) weights value reduction (for a visual representation of __L2__ effect see [here](https://towardsdatascience.com/preventing-deep-neural-network-from-overfitting-953458db800a)). 
+ - __Model techniques__, i.e. techniques that depend not on the architecture, rather on the training process performed to the network; for this case, recommended to use [__early stop__](https://www.tensorflow.org/versions/r2.0/api_docs/python/tf/keras/callbacks/EarlyStopping) and [__reduce learning rate__](https://www.tensorflow.org/versions/r2.0/api_docs/python/tf/keras/callbacks/ReduceLROnPlateau) as `base techniques`. 
+
+## Homework
+For next week, starting the __exploratory data analysis__ of our _next challenge_ the `Histopathologic Cancer Detection`, see [here](https://www.kaggle.com/c/histopathologic-cancer-detection). :smiling_imp: 
+
+-----
