@@ -54,3 +54,14 @@ For next week, starting the __exploratory data analysis__ of our _next challenge
 Additionally, I recommend reading the following [tutorial](https://towardsdatascience.com/gentle-dive-into-math-behind-convolutional-neural-networks-79a07dd44cf9), to __know how do *convolutional layers learn*__.
 
 -----
+# Session 10
+## Course content
+During this course the main goal has been achieved, the exploration, data pipeline creation and initial architecture creation of the [challenge](https://www.kaggle.com/c/histopathologic-cancer-detection). Several doubts have been explained and to mention the different of __Keras_ flows:
+* flow_from_directory* : takes images from the directories, with a special structure.
+    - category_1
+    - category_2
+    - category_x
+* flow_from_dataframe*: takes images from a directory, with no need of special structure, the category is informed in the _dataframe_.
+
+## Homework
+For the next week week, the __goal__ is to _try different architectures_ trying to improve in the __Kaggle leaderboard rank__. It is recommended to start with an initial architecture, and try small modifications over it; the smaller the _better_ to be able to understand the effect of the __modification__. For this is recommended to _write the assumptions_ before constructing the architecture, and after the _conclusions_.
